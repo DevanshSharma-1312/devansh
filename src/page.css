@@ -1,0 +1,18 @@
+main{font-family:"Arial Narrow",Arial,sans-serif;overflow:hidden}
+section{width:1200px;margin:0 auto;padding:110px 0;scroll-margin:0}
+h2{border:0;padding:0;margin:0 0 40px;line-height:0}h2 svg{height:76px;overflow:visible}
+h3{font-family:Impact,sans-serif;font-weight:400;letter-spacing:.5px}
+.pin{height:900px;padding:60px 0;box-sizing:border-box;position:relative}
+.anim #about{width:1440px}.anim #about h2{position:absolute;z-index:2;left:0;right:0;top:390px;text-align:center}
+.anim #about img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.anim #about p{position:absolute;left:120px;bottom:60px;max-width:760px;background:#000d;border-left:8px solid #D4121A;padding:20px 26px;font-size:22px}
+.anim .grid{display:block;position:relative;height:640px;perspective:1400px}
+.anim .grid article{position:absolute;left:240px;width:720px}
+.anim .track{display:flex;gap:28px;width:max-content}
+.anim .track .row{display:block;width:460px;min-height:320px;box-sizing:border-box;padding:34px;border:4px solid #000;outline:2px solid #D4121A;background:#D4121A22}
+.anim .track small{font-size:22px}.anim .track h3{font-size:34px;margin:24px 0 12px}.anim .track p{font-size:20px}
+#ask{position:fixed;right:24px;bottom:96px;z-index:20;padding:14px 22px;background:#D4121A;color:#fff;border:3px solid #000;box-shadow:5px 5px 0 #000;font:20px Impact,sans-serif;cursor:pointer}
+#chat{position:fixed;right:24px;bottom:164px;z-index:20;width:380px;background:#140303;color:#fff;border:3px solid #D4121A;padding:14px;font:16px/1.45 Arial,sans-serif}
+#chat[hidden]{display:none}#log{height:300px;overflow-y:auto}#log div{margin:0 0 10px;padding:9px 12px;background:#2b0b0b}#log .me{background:#D4121A;margin-left:60px}
+#chips button{margin:0 6px 6px 0;background:none;color:#fff;border:1px solid #c9b4b4;padding:4px 10px;cursor:pointer}
+#q{width:100%;box-sizing:border-box;padding:10px;font:inherit}

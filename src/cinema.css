@@ -1,0 +1,16 @@
+main{overflow:clip;background:radial-gradient(1200px 700px at 80% 10%,#3a0a0a,#0b0202 70%)}
+main>*:not(#sky){position:relative;z-index:1}
+#sky{display:block;position:sticky;top:0;width:100%;height:100vh;margin-bottom:-100vh;pointer-events:none}
+.pen{position:relative;display:table;margin:0 0 8px;font:700 46px/1.2 Caveat,cursive;color:#ffcf6b;white-space:nowrap}
+.pen span{display:block;padding-right:6px}
+.pen i{position:absolute;left:100%;top:6px;width:7px;height:42px;background:linear-gradient(#eee 70%,#ffcf6b);clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%);transform:rotate(38deg);transform-origin:bottom;opacity:0}
+.anim #about>.pen{position:absolute;z-index:2;left:50%;top:310px;translate:-50% 0;text-shadow:0 2px 12px #000}
+.anim .grid{height:570px}
+.bar2{position:fixed;left:0;right:0;height:44px;background:#000;z-index:10;transition:transform .8s;pointer-events:none}
+.bar2.t{top:0;transform:translateY(-100%)}.bar2.b{bottom:0;transform:translateY(100%)}.film .bar2{transform:none}
+#progress{position:fixed;left:0;top:0;height:3px;width:100%;background:linear-gradient(90deg,#D4121A,#ffcf6b);transform-origin:left;transform:scaleX(0);z-index:11}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin:44px 0}
+.stats div{border-top:2px solid #ffcf6b;background:linear-gradient(#ffcf6b14,transparent);padding:22px}
+.stats b{display:block;font:84px/1 Impact,sans-serif;color:#fff}
+#hire p{font-size:26px;max-width:900px}
+#hire a{display:inline-block;margin-top:20px;padding:18px 40px;background:#D4121A;font:26px Impact,sans-serif;text-decoration:none;box-shadow:0 0 50px #D4121A99}
